@@ -9,4 +9,4 @@ template IdentityProof() {
     computed === pub;
 }
 
-component main = IdentityProof();
+// Template used by identity_main.circom and age_verification.circom
